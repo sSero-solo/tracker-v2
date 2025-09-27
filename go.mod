@@ -1,4 +1,4 @@
-module github.com/Yandex-Practicum/tracker
+module github.com/sSero-solo/tracker-v2
 
 go 1.24.1
 
