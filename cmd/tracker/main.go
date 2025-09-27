@@ -3,10 +3,10 @@ package main
 import (
 	"fmt"
 
-	"github.com/Yandex-Practicum/tracker/internal/actioninfo"
-	"github.com/Yandex-Practicum/tracker/internal/daysteps"
-	"github.com/Yandex-Practicum/tracker/internal/personaldata"
-	"github.com/Yandex-Practicum/tracker/internal/trainings"
+	"github.com/sSero-solo/tracker-v2/internal/actioninfo"
+	"github.com/sSero-solo/tracker-v2/internal/daysteps"
+	"github.com/sSero-solo/tracker-v2/internal/personaldata"
+	"github.com/sSero-solo/tracker-v2/internal/trainings"
 )
 
 func main() {
